@@ -1,0 +1,167 @@
+﻿powershell : 192 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+In riga:1 car:516
++ ... rse -Force; powershell -ExecutionPolicy Bypass -File build.ps1 *> bui ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (192 INFO: PyIns... hooks: 2026.10:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+192 INFO: Python: 3.15.2
+216 INFO: Platform: Windows-11-10.0.26300-SP0
+217 INFO: Python environment: D:\claude\VideoDownloader\.venv
+217 INFO: wrote D:\claude\VideoDownloader\VideoDownloader.spec
+219 INFO: Removing temporary files and cleaning cache in C:\Users\murmu\AppData\Local\pyinstaller
+949 INFO: Module search paths (PYTHONPATH):
+['D:\\claude\\VideoDownloader',
+ 'C:\\Users\\murmu\\AppData\\Local\\Python\\pythoncore-3.15-64\\python315.zip',
+ 'C:\\Users\\murmu\\AppData\\Local\\Python\\pythoncore-3.15-64\\DLLs',
+ 'C:\\Users\\murmu\\AppData\\Local\\Python\\pythoncore-3.15-64\\Lib',
+ 'C:\\Users\\murmu\\AppData\\Local\\Python\\pythoncore-3.15-64',
+ 'D:\\claude\\VideoDownloader\\.venv',
+ 'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages',
+ 'D:\\claude\\VideoDownloader']
+1364 INFO: Appending 'datas' from .spec
+1395 INFO: checking Analysis
+1396 INFO: Building Analysis because Analysis-00.toc is non existent
+1396 INFO: Looking for Python shared library...
+1396 INFO: Using Python shared library: C:\Users\murmu\AppData\Local\Python\pythoncore-3.15-64\python315.dll
+1396 INFO: Running Analysis Analysis-00.toc
+1396 INFO: Target bytecode optimization level: 0
+1396 INFO: Initializing module dependency graph...
+1398 INFO: Initializing module graph hook caches...
+1404 INFO: Analyzing modules for base_library.zip ...
+2460 INFO: Processing standard module hook 'hook-encodings.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3097 INFO: Processing standard module hook 'hook-math.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4105 INFO: Processing standard module hook 'hook-difflib.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4113 INFO: Processing standard module hook 'hook-heapq.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4191 INFO: Processing standard module hook 'hook-pickle.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4765 INFO: Caching module dependency graph...
+4786 INFO: Analyzing D:\claude\VideoDownloader\video_downloader.py
+4842 INFO: Processing standard module hook 'hook-yt_dlp.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\yt_dlp\\__pyinstaller'
+5051 WARNING: collect_data_files - skipping data collection for module 'curl_cffi' as it is not a package.
+5052 WARNING: collect_data_files - skipping data collection for module 'yt_dlp_ejs' as it is not a package.
+5130 INFO: Processing standard module hook 'hook-xml.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5177 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5414 INFO: Processing standard module hook 'hook-platform.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5438 INFO: Processing standard module hook 'hook-sysconfig.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5441 INFO: Processing standard module hook 'hook-_ctypes.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5469 INFO: Processing standard module hook 'hook-sqlite3.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5933 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+10822 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+10824 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+11076 INFO: Processing standard module hook 'hook-_tkinter.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11129 INFO: Analyzing hidden import 'yt_dlp.__main__'
+11130 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller'
+11130 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller.hook-yt_dlp'
+11288 INFO: Processing standard module hook 'hook-webbrowser.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+11543 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+11544 INFO: SetuptoolsInfo: initializing cached setuptools info...
+12017 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 
+'setuptools._vendor.importlib_metadata'!
+12022 INFO: Processing standard module hook 'hook-setuptools.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12032 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12050 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12051 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 
+'setuptools._vendor.jaraco'!
+12058 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12058 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 
+'setuptools._vendor.more_itertools'!
+12148 INFO: Processing standard module hook 'hook-_osx_support.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12151 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12159 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12330 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12332 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12338 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12338 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 
+'setuptools._vendor.backports'!
+12661 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+12661 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 
+'setuptools._vendor.tomli'!
+13072 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+13073 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 
+'setuptools._vendor.wheel'!
+13110 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13126 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+13127 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+13146 INFO: Processing standard module hook 'hook-win32ctypes.core.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13809 INFO: Analyzing hidden import 'yt_dlp.compat._deprecated'
+13810 INFO: Analyzing hidden import 'yt_dlp.compat._legacy'
+13814 INFO: Analyzing hidden import 'yt_dlp.utils._deprecated'
+13816 INFO: Analyzing hidden import 'yt_dlp.utils._legacy'
+13822 INFO: Processing module hooks (post-graph stage)...
+13917 INFO: Processing standard module hook 'hook-_tkinter.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13930 INFO: Performing binary vs. data reclassification (1063 entries)
+13989 INFO: Looking for ctypes DLLs
+14065 INFO: Analyzing run-time hooks ...
+14069 INFO: Including run-time hook 'pyi_rth_inspect.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14072 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14074 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14075 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14076 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 
+'D:\\claude\\VideoDownloader\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+14098 INFO: Creating base_library.zip...
+14114 INFO: Looking for dynamic libraries
+14694 INFO: Extra DLL search directories (AddDllDirectory): []
+14694 INFO: Extra DLL search directories (PATH): []
+14859 INFO: Warnings written to D:\claude\VideoDownloader\build\VideoDownloader\warn-VideoDownloader.txt
+14903 INFO: Graph cross-reference written to D:\claude\VideoDownloader\build\VideoDownloader\xref-VideoDownloader.html
+14943 INFO: checking PYZ
+14943 INFO: Building PYZ because PYZ-00.toc is non existent
+14943 INFO: Building PYZ (ZlibArchive) D:\claude\VideoDownloader\build\VideoDownloader\PYZ-00.pyz
+15391 INFO: Building PYZ (ZlibArchive) D:\claude\VideoDownloader\build\VideoDownloader\PYZ-00.pyz completed 
+successfully.
+15414 INFO: checking PKG
+15414 INFO: Building PKG because PKG-00.toc is non existent
+15414 INFO: Building PKG (CArchive) VideoDownloader.pkg
+16599 INFO: Building PKG (CArchive) VideoDownloader.pkg completed successfully.
+16609 INFO: Bootloader 
+D:\claude\VideoDownloader\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+16609 INFO: checking EXE
+16609 INFO: Building EXE because EXE-00.toc is non existent
+16609 INFO: Building EXE from EXE-00.toc
+16611 INFO: Copying bootloader EXE to D:\claude\VideoDownloader\dist\VideoDownloader.exe
+16638 INFO: Copying icon to EXE
+16663 INFO: Copying 0 resources to EXE
+16663 INFO: Embedding manifest in EXE
+16686 INFO: Appending PKG archive to EXE
+16752 INFO: Fixing EXE headers
+16930 INFO: Building EXE from EXE-00.toc completed successfully.
+16940 INFO: Build complete! The results are available in: D:\claude\VideoDownloader\dist
+Adding imports: ['yt_dlp.compat._legacy', 'yt_dlp.compat._deprecated', 'yt_dlp.utils._legacy', 'yt_dlp.utils._deprecated', 'Cryptodome', 'mutagen', 'brotli', 'certifi', 'secretstorage', 'curl_cffi']
+Pronto: dist\VideoDownloaderPortable
